@@ -1,91 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Kings Hospital Colombo</title>
-        <link rel="icon" type="image/png" href="/images/favicon.jpg">
-    
-        <script src="https://kit.fontawesome.com/c1df782baf.js"></script>
-        <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-straight/css/uicons-regular-straight.css'>
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="about.css">
-    </head>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asiri Hospital Colombo</title>
+
+    <link rel="icon" type="image/png" href="images/asiri_logo.png">
+    <script src="https://kit.fontawesome.com/c1df782baf.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-straight/css/uicons-regular-straight.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="about.css" />
+</head>
 <body>
-    <!-- headersection starts -->
 
-    <header>
-        <div class="logo"><img src="images/logo.jpg" alt="Kings Hospital logo"></div>
-
-        <nav class="navbar">
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="services.html">Services</a>
-            <a href="facilities.html">Facilities</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-        <div class="right-icons">
-            <div id="menu-bars" class="fas fa-bars"></div>
-            <div class="btn">Make Appointment</div>
-        </div>
-    </header>
-    <!-- End of the header section -->
-    
-    <!-- About section started -->
-    
-    <div class="main-about">
-        <img src="images/bg3.jpg" alt="Background" class="blur-bg">
-        <div class="inner-main-about">
-            <div class="about-inner-content-left">
-                <img src="images/hospital1.jpg" alt="">
-            </div>
-
-            <div class="about-inner-content">
-                <div class="about-right-content">
-                    <h2>Our History</h2>
-                    <p class="aboutsec-content">Since its inception in 1995, Kings Hospital has been at the helm of Colombo's 
-                        healthcare. What was initially a vision of offering quality healthcare to individuals and families grew 
-                        into one of the most trusted private healthcare facilities in the country. In due course, we expanded our 
-                        services, invested in state-of-the-art technology, and hired expert specialists to meet the growing 
-                        healthcare needs of the community.
-                    </p>        
-                </div>
-            </div>
-        </div>
+<!-- Header -->
+<header>
+    <div class="logo">
+        <img src="images/asiri_logo.png" alt="Asiri Hospital Logo">
     </div>
 
-    <!-- About section ended -->
+    <nav class="navbar">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
-    <!-- Vision and misson section started -->
-    <div class="vm-content">
-        <div class="about-vm">
-            <h2>Our Vision</h2>
-            <P>To be the leading private healthcare provider in Sri Lanka, recognized for excellence in patient care, medical 
-                innovation, and community wellness. We aim to set the standard for quality healthcare services and be a trusted
-                 partner in the journey to better health.</P>
-        </div>
-
-        <div class="about-vm">
-            <h2>Our Mission</h2>
-            <P>To deliver exceptional healthcare services with compassion, integrity, and professionalism, ensuring that 
-                every patient receives the best possible care. We are committed to improving the health and well-being of the 
-                people we serve by offering advanced medical treatment, expert consultations, and personalized care.</P>
-        </div>
-
+    <div class="right-icons">
+        <i id="menu-bars" class="fas fa-bars"></i>
+        <div class="btn book-btn">Make Appointment</div>
     </div>
-    <!-- Vision and misson section ended -->
+</header>
 
+<!-- About Section -->
+<section class="about-wrapper">
+    <img src="images/bg3.jpg" class="bg-blur" alt="Background">
     
+    <div class="about-container">
+        <div class="about-left">
+            <img src="images/hospital1.jpg" alt="Hospital Image">
+        </div>
 
-    <!-- doctors section starts  -->
+        <div class="about-right">
+            <h2>Our Journey</h2>
+            <p>
+                Since opening our doors in 1995, Kings Hospital has evolved into one of Sri Lanka’s most respected
+                healthcare institutions. What began as a mission to deliver reliable medical services has grown into a
+                state-of-the-art facility serving thousands of families annually. Our dedication to innovation,
+                compassionate care, and highly skilled specialists continues to drive us forward.
+            </p>
+        </div>
+    </div>
+</section>
 
-    <section class="doctors" id="doctors">
-        <h1 class="heading">our <span>doctors</span></h1>
-  
-        <div class="box-container">
+<!-- Vision & Mission -->
+<section class="vm-section">
+    <div class="vm-box">
+        <h2>Our Vision</h2>
+        <p>
+            To be Sri Lanka’s most trusted private healthcare provider, recognized for exceptional clinical care,
+            advanced medical innovation, and a strong commitment to community well-being.
+        </p>
+    </div>
+
+    <div class="vm-box">
+        <h2>Our Mission</h2>
+        <p>
+            To provide world-class medical services with compassion and respect. We strive to enhance lives through
+            professional excellence, advanced treatment, and truly personalized patient care.
+        </p>
+    </div>
+</section>
+
+<!-- Doctors -->
+<section class="doctors">
+    <h1 class="heading">Meet Our <span>Specialists</span></h1>
+
+    <div class="box-container">
         
-          <div class="box">
+        <div class="box">
             <img src="images/doc-1.jpg" alt="" />
             <h3>Dr. Ayesha Fernando</h3>
             <span>Consultant Physician</span>
@@ -95,9 +91,9 @@
                 <a href="#" class="fab fa-instagram"></a>
                 <a href="#" class="fab fa-linkedin"></a>
             </div>
-          </div>
-  
-          <div class="box">
+        </div>
+
+        <div class="box">
             <img src="images/doc-2.jpg" alt="" />
             <h3>Dr. Rohan Perera</h3>
             <span>Orthopedic Surgeon</span>
@@ -107,9 +103,9 @@
                 <a href="#" class="fab fa-instagram"></a>
                 <a href="#" class="fab fa-linkedin"></a>
             </div>
-          </div>
-  
-          <div class="box">
+        </div>
+
+        <div class="box">
             <img src="images/doc-3.jpg" alt="" />
             <h3>Dr. Nishantha Silva</h3>
             <span>Cardiologist</span>
@@ -119,9 +115,9 @@
                 <a href="#" class="fab fa-instagram"></a>
                 <a href="#" class="fab fa-linkedin"></a>
             </div>
-          </div>
-  
-          <div class="box">
+        </div>
+
+        <div class="box">
             <img src="images/doc-4.jpg" alt="" />
             <h3>Dr. Chaminda Wijesuriya</h3>
             <span>Neurologist</span>
@@ -131,9 +127,9 @@
                 <a href="#" class="fab fa-instagram"></a>
                 <a href="#" class="fab fa-linkedin"></a>
             </div>
-          </div>
-  
-          <div class="box">
+        </div>
+
+        <div class="box">
             <img src="images/doc-5.jpg" alt="" />
             <h3>Dr. Lakshman Jayawardena</h3>
             <span>Urologist</span>
@@ -143,9 +139,9 @@
                 <a href="#" class="fab fa-instagram"></a>
                 <a href="#" class="fab fa-linkedin"></a>
             </div>
-          </div>
-  
-          <div class="box">
+        </div>
+
+        <div class="box">
             <img src="images/doc-6.jpg" alt="" />
             <h3>Dr. Sanjaya Rajapaksa</h3>
             <span>General Surgeon</span>
@@ -155,44 +151,24 @@
                 <a href="#" class="fab fa-instagram"></a>
                 <a href="#" class="fab fa-linkedin"></a>
             </div>
-          </div>
         </div>
-      </section>
-  
-      <!-- doctors section ends -->
 
-        <!-- footer section starts  -->
+    </div>
+</section>
 
-        <section class="footer">
-            <div class="footer-box-container">
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-box">
+        <h3>Follow Us</h3>
+        <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
 
-                <div class="box">
-                    <h3>follow us</h3>
-                    <div class="info">
-                        <a href="#">
-                        <i class="fab fa-facebook-f"></i> facebook
-                        </a>
-                        <a href="#">
-                        <i class="fab fa-twitter"></i> twitter
-                        </a>
-                        <a href="#">
-                        <i class="fab fa-instagram"></i> instagram
-                        </a>
-                        <a href="#">
-                        <i class="fab fa-linkedin"></i> linkedin
-                        </a>
-                        <a href="#">
-                        <i class="fab fa-pinterest"></i> pinterest
-                        </a>
-                    </div>
-
-                </div>
-        
-                <div class="credit">
-                Kings Hospital IT Deparment | all rights reserved @2024
-            </div>
-        </section>
-      
-        <!-- footer section ends -->
+    <div class="credit">
+        © 2025 | Department of IT Asiri Hospitals | All Rights Reserved
+    </div>
+</footer>
 </body>
 </html>

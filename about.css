@@ -1,117 +1,157 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
 
 :root {
-    --maincolor:#83b377;
-    --secondcolor:#dbdf20;
-    --thirdcolor:#d1db48;
-    --textcolor:#2c2323;
+    --maincolor: #007FFF;         /* azure blue */
+    --secondcolor: #87CEFA;       /* light sky blue */
+    --thirdcolor: #E3F2FD;        /* subtle light blue */
+    --textcolor: #1c1c1c;
 }
 
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    outline: none;
-    border: none;
-    text-decoration: none;
-    transition: all .2s linear;
     font-family: "Inter", sans-serif;
 }
 
-.vm-content {
+/* About Background */
+.about-wrapper {
+    position: relative;
+    padding: 100px 5%;
     display: flex;
+    justify-content: center;
     align-items: center;
-    flex-direction: column;
-    justify-content: center; 
-    padding: 20px;
-    padding-bottom: 150px;
-    text-align: center;
-    background-color: #5dd6b2;
 }
 
-.vm-content .about-vm{
-    padding: 10px;
-    margin: 10px;
-    background-color: #f0e8e8;
-    border: 1px solid #d4bebe;
-    width: 50%;
-    box-shadow: 10px 10px 5px #d4bebe;
-    border-radius: 25px;
-    height: 100%;
+.bg-blur {
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter: blur(4px) brightness(0.9);
+    z-index:-1;
 }
-.vm-content .about-vm h2{
-    padding: 5px;
+
+.about-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about-left img {
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.about-right h2 {
+    font-size: 2.8rem;
     color: var(--maincolor);
-    text-align: center;   
-    font-size: 3rem; 
-}
-.vm-content .about-vm p{
-    padding: 10px;
-    color: var(--textcolor);
-    text-align: center;   
-    font-size: 2.5rem; 
+    margin-bottom: 15px;
 }
 
-.doctors{
-    padding: 20px;
-    background-image: url(images/bg2.jpg);
-    background-position: center;
-    background-size: cover;
-}
-.doctors .box-container{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
-    gap:2rem;
-    padding-left: 200px;
-    padding-Right: 200px;
-    padding-bottom: 100px;
+.about-right p {
+    font-size: 1.2rem;
+    line-height: 1.7;
 }
 
-.doctors .box-container .box{
-    text-align: center;
-    background:#fff;
-    border-radius: .5rem;
-    box-shadow: 0 10px 10px var(--textcolor);
-    border: 3px solid var(--maincolor);
-    padding:2rem;
+/* Vision Mission */
+.vm-section {
+    padding: 70px 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: var(--secondcolor);
 }
 
-.doctors .box-container .box img{
-    height: 20rem;
-    border:var(--border);
-    border-radius: .5rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+.vm-box {
+    background: var(--thirdcolor);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
-.doctors .box-container .box h3{
-    color:var(--textcolor);
-    font-size: 2.5rem;
-}
-
-.doctors .box-container .box span{
-    color:var(--maincolor);
-    font-size: 1.5rem;
-}
-
-.doctors .box-container .box .share{
-    padding-top: 2rem;
-}
-
-.doctors .box-container .box .share a{
-    height: 5rem;
-    width: 5rem;
-    line-height: 4.5rem;
+.vm-box h2 {
+    color: var(--maincolor);
+    margin-bottom: 10px;
     font-size: 2rem;
-    color:var(--maincolor);
-    border-radius: .5rem;
-    border:var(--border);
-    margin:.3rem;
 }
 
-.doctors .box-container .box .share a:hover{
-    background:var(rgb(6, 37, 6));
-    color:#64e631;
-    box-shadow: var(black);
+/* Doctors Section */
+.doctors {
+    background-image: url(images/bg2.jpg);
+    background-size: cover;
+    padding: 80px 8%;
+}
+
+.doctors .heading {
+    text-align:center;
+    font-size: 2.8rem;
+    margin-bottom: 40px;
+}
+
+.doctors span {
+    color: var(--maincolor);
+}
+
+.box-container {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+}
+
+.box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid var(--maincolor);
+    text-align: center;
+}
+
+.box img {
+    height: 200px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.box h3 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.box span {
+    font-size: 1rem;
+    color: var(--maincolor);
+}
+
+.share a {
+    margin: 0 5px;
+    font-size: 1.2rem;
+    color: var(--maincolor);
+}
+
+.share a:hover {
+    opacity: 0.7;
+}
+
+/* Footer */
+.footer {
+    background: var(--maincolor);
+    padding: 30px;
+    color: white;
+    text-align: center;
+}
+
+.footer a {
+    color:white;
+    display: block;
+    margin: 2px 0;
+}
+
+.credit {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    opacity: 0.9;
 }
