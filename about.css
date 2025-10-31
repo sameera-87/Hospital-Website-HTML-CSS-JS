@@ -1,4 +1,16 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+=======
+/* .about .about-content{
+    display: flex;
+}
+.about .about-content img{
+    width: 20px;
+    height: 30px;
+} */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+>>>>>>> parent of 9b6bffe (Project completed)
 
 :root {
     --maincolor: #007FFF;         /* azure blue */
