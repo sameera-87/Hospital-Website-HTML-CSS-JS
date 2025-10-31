@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
 
 :root {
-    --maincolor:#007FFF;        /* Azure Blue */
-    --secondcolor:#ADD8E6;      /* Light Blue */
-    --textcolor:#0f172a;        /* Dark Blue/Black tone */
+    --maincolor:#007FFF;        
+    --secondcolor:#7bc9e3;    
+    --textcolor:#0f172a;       
 }
 
 *{
@@ -84,23 +84,57 @@ header{
 .home-left-content p{
     font-size:1.8rem;
     color:#1e293b;
+    margin-top: 50px;
 }
 
-.home-btn a{
-    display:inline-block;
-    padding:1.2rem 3rem;
-    background:var(--maincolor);
-    color:#fff;
-    border-radius:4px;
+/* Home buttons container */
+.home-btn {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
 }
 
-.homebtnsec{
-    background:transparent!important;
-    color:var(--textcolor)!important;
-    border:2px solid var(--maincolor);
+/* Primary button (Learn More) */
+.home-btn a {
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 50px;
+    background: var(--maincolor);
+    color: #fff;
+    border: 2px solid var(--maincolor);
+    box-shadow: 0 4px 12px rgba(0, 127, 255, 0.3);
+    transition: all 0.3s ease;
 }
+
+/* Primary hover effect */
+.home-btn a:hover {
+    background: #005fcc;
+    border-color: #005fcc;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 95, 204, 0.4);
+}
+
+/* Secondary button (Book Appointment) */
+.home-btn .homebtnsec {
+    background: transparent;
+    color: var(--maincolor);
+    border: 2px solid var(--maincolor);
+    box-shadow: none;
+}
+
+/* Secondary hover effect */
+.home-btn .homebtnsec:hover {
+    background: var(--maincolor);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 127, 255, 0.4);
+}
+
 
 .home-right-content img{
+    margin-top: 20px;
     width:100%;
     border:2px solid #e0e7ff;
     border-radius:8px;
@@ -147,10 +181,14 @@ header{
     z-index:-1;
 }
 .inner-main-about{
-    display:flex; flex-wrap:wrap; gap:3rem;
+    display:flex; 
+    flex-wrap:wrap; 
+    gap:3rem;
 }
 .about-inner-content-left img{
-    width:100%; border-radius:10px;
+    border-radius:10px;
+    width: 100%;
+
 }
 .about-right-content h2{
     font-size:2.6rem;

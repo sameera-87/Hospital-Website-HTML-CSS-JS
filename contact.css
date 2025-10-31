@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
 
-/* --- Theme Colors --- */
+
 :root {
-    --primary-color: #007FFF;      /* Azure Blue */
-    --secondary-color: #6EC9FF;    /* Light Blue */
+    --primary-color: #007FFF;     
+    --secondary-color: #6EC9FF;    
     --text-dark: #1a1a1a;
     --input-border: #c9c9c9;
     --white: #ffffff;
@@ -21,38 +21,71 @@
     font-family: "Inter", sans-serif;
 }
 
-/* ---------------- Enquiry Section ---------------- */
+/* Enquiry Section */
 .enquiry {
-    background: url(images/bg6.jpg) center/cover no-repeat;
+    background: linear-gradient(135deg, rgba(0,127,255,0.15), rgba(255,255,255,0.1)),
+                url(images/bg2.jpg) center/cover no-repeat;
     margin-top: 110px;
-    padding: 60px;
+    padding: 80px 20px;
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Floating subtle particles */
+.enquiry::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 1%, transparent 10%);
+    background-size: 50px 50px;
+    animation: floatBg 25s linear infinite;
+    z-index: 0;
+    opacity: 0.5;
+}
+
+@keyframes floatBg {
+    from { transform: translate(0, 0); }
+    to { transform: translate(-25%, -25%); }
 }
 
 .enquiry h3 {
-    font-size: 26px;
-    font-weight: 600;
+    font-size: 28px;
+    font-weight: 700;
     text-align: center;
-    color: var(--text-dark);
-    margin-bottom: 20px;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
+/* Glassy Form Box */
 .enquiry .equiry-form {
-    padding: 25px;
-    border-radius: 18px;
-    background: rgba(255,255,255,0.35);
-    border: 1px solid var(--white);
-    backdrop-filter: blur(12px);
-    box-shadow: 0px 12px 25px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 1;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
     max-width: 550px;
     width: 100%;
+    animation: floatForm 6s ease-in-out infinite alternate;
 }
 
+@keyframes floatForm {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-10px); }
+}
+
+/* Table Styles */
 .data-table {
     width: 100%;
-    border-spacing: 12px;
+    border-spacing: 14px;
 }
 
 .labels {
@@ -62,38 +95,53 @@
     padding-right: 8px;
 }
 
+/* Inputs */
 .box {
     width: 100%;
-    padding: 10px 12px;
-    font-size: 14px;
+    padding: 12px 14px;
+    font-size: 15px;
     border: 1px solid var(--input-border);
-    border-radius: 6px;
+    border-radius: 8px;
     color: var(--text-dark);
+    background: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
 }
 
 .box:focus {
     border-color: var(--primary-color);
+    box-shadow: 0 0 10px rgba(0,127,255,0.4);
+    transform: scale(1.02);
+}
+
+/* Textarea */
+textarea.box {
+    resize: none;
 }
 
 /* Submit Button */
 .enquiry .btn {
     width: 100%;
-    padding: 10px;
-    margin-top: 15px;
+    padding: 12px;
+    margin-top: 20px;
     text-align: center;
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 600;
     color: var(--white);
-    background: var(--primary-color);
-    border-radius: 6px;
+    background: linear-gradient(135deg, var(--primary-color), #0099ff);
+    border-radius: 8px;
     cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 127, 255, 0.35);
+    transition: all 0.3s ease;
 }
 
 .enquiry .btn:hover {
-    background: #005FCC;
+    background: linear-gradient(135deg, #0066cc, #0099ff);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 127, 255, 0.45);
 }
 
-/* ---------------- Contact Info Section ---------------- */
+
+/* Contact Info Section */
 .contact-info {
     margin-top: 30px;
     display: flex;
@@ -142,4 +190,69 @@
 .contact-info .box .info i {
     font-size: 20px;
     color: var(--primary-color);
+}
+
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, #025cb7, #314b5c);
+    color: #f8f9fa; 
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: url('https://svgshare.com/i/uWz.svg') repeat-x;
+    background-size: contain;
+    opacity: 0.8;
+}
+
+/* Footer heading */
+.footer-box h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+/* Social icons */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links a {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border-radius: 50%;
+    padding: 12px;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.social-links a:hover {
+    background: #ffffff;
+    color: #007FFF;
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.credit {
+    margin-top: 25px;
+    font-size: 0.95rem;
+    color: #f0f8ff;
+    opacity: 0.9;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    padding-top: 15px;
+    letter-spacing: 0.5px;
 }

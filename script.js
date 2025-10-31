@@ -75,6 +75,4 @@ function validateEnquiryForm(event) {
     }
 }
 
-//attach the validation to the event
-document.querySelector("form").addEventListener("submit", validateEnquiryForm);
 
